@@ -116,7 +116,7 @@ org.quartz.dataSource.qzDS.maxConnection:10`
 
 （1）MyJob
 
-`package com.dufy.jdbctest;
+```package com.dufy.jdbctest;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -142,9 +142,9 @@ public class MyJob implements Job{
 
 
 
-}`
+}```
 （2）QuartzJdbcTest 
-`package com.dufy.jdbctest;
+```package com.dufy.jdbctest;
 
 import java.text.ParseException;
 import java.util.List;
@@ -243,7 +243,7 @@ public class QuartzJdbcTest {
 
         }
     }
-}`
+}```
 运行结果： 
 ![](http://img.blog.csdn.net/20170204163432263?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvdTAxMDY0ODU1NQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
