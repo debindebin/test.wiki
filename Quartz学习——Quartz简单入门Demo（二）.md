@@ -1,9 +1,9 @@
 要学习Quartz框架，首先大概了解了Quartz的基本知识后，在通过简单的例子入门，一步一个脚印的走下去。
 下面介绍Quartz入门的示例，由于Quartz的存储方式分为RAM和JDBC，分别对这两种进行简单的说明。并附上代码！
 首先需要添加Quartz的Jar包 ，我使用的是quartz.2.2.1版本！ 
-``<!-- quartz -->
+`<!-- quartz -->
     <dependency>
-         <groupId>org.quartz-scheduler</groupId>
+          <groupId>org.quartz-scheduler</groupId>
          <artifactId>quartz</artifactId>
          <version>2.2.1</version>
     </dependency>
@@ -11,11 +11,10 @@
             <groupId>org.quartz-scheduler</groupId>
             <artifactId>quartz-jobs</artifactId>
             <version>2.2.1</version>
-        </dependency>``
+        </dependency>`
 1：RAM方式
 要测试RAMdemo的代码，请先删除demo中这个quartz.properties文件，或者重命名！否则会测试不成功！
 （1）：Job
-
 `package com.dufy.learn;
 import java.util.Date;
 import org.quartz.Job;
