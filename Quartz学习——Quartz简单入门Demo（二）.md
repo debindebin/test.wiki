@@ -15,7 +15,8 @@
 1：RAM方式
 要测试RAMdemo的代码，请先删除demo中这个quartz.properties文件，或者重命名！否则会测试不成功！
 （1）：Job
-`package com.dufy.learn;
+`
+package com.dufy.learn;
 
 import java.util.Date;
 
@@ -35,7 +36,8 @@ public class RAMJob implements Job{
         _log.info("Say hello to Quartz" + new Date());
     }
 
-}`
+}
+`
 （2）：QuartzTest
 `package com.dufy.learn;
 
