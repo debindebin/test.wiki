@@ -33,10 +33,9 @@
       }
     }
 （2）：QuartzTest
+
     package com.dufy.learn;
-
     import java.util.Date;
-
     import org.quartz.CronScheduleBuilder;
     import org.quartz.JobBuilder;
     import org.quartz.JobDetail;
