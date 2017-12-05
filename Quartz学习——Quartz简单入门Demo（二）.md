@@ -16,21 +16,21 @@
 1：RAM方式
 要测试RAMdemo的代码，请先删除demo中这个quartz.properties文件，或者重命名！否则会测试不成功！
 （1）：Job
-` package com.dufy.learn;
-  import java.util.Date;
-  import org.quartz.Job;
-  import org.quartz.JobExecutionContext;
-  import org.quartz.JobExecutionException;
-  import org.slf4j.Logger;
-  import org.slf4j.LoggerFactory;
-  public class RAMJob implements Job{
-    private static Logger _log = LoggerFactory.getLogger(RAMJob.class);
-    @Override
-    public void execute(JobExecutionContext arg0) throws JobExecutionException {
-        _log.info("Say hello to Quartz" + new Date());
+    package com.dufy.learn;
+    import java.util.Date;
+    import org.quartz.Job;
+    import org.quartz.JobExecutionContext;
+    import org.quartz.JobExecutionException;
+    import org.slf4j.Logger;
+    import org.slf4j.LoggerFactory;
+    
+    public class RAMJob implements Job{
+      private static Logger _log = LoggerFactory.getLogger(RAMJob.class);
+      @Override
+      public void execute(JobExecutionContext arg0) throws JobExecutionException {
+         _log.info("Say hello to Quartz" + new Date());
+      }
     }
-}
-`
 （2）：QuartzTest
 `package com.dufy.learn;
 
