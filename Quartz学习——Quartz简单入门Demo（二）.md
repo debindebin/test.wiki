@@ -115,11 +115,10 @@ org.quartz.dataSource.qzDS.password:root
 org.quartz.dataSource.qzDS.maxConnection:10`
 
 （1）MyJob
-				package com.dufy.jdbctest;
 
+				package com.dufy.jdbctest;
 				import java.text.SimpleDateFormat;
 				import java.util.Date;
-
 				import org.quartz.Job;
 				import org.quartz.JobExecutionContext;
 				import org.quartz.JobExecutionException;
